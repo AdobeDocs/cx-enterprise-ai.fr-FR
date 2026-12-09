@@ -5,9 +5,9 @@ user-guide-description: Découvrez comment créer, configurer, intégrer et éte
 description: En savoir plus sur les outils d’IA de CX Enterprise. Améliorez vos connaissances sur les produits et obtenez des informations opérationnelles à l’aide de l’IA dans CX Enterprise.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: e37384909f970135bf01575808b27d0283b6e951
+source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
 workflow-type: tm+mt
-source-wordcount: '222'
+source-wordcount: '219'
 ht-degree: 23%
 ---
 
@@ -30,7 +30,6 @@ ht-degree: 23%
 - IA dédiée à l’agent {#agents}
   - [Agent Orchestrator](./agents/agent-orchestrator.md)
   - [Agent Audience](./agents/audience.md)
-  - [Data Insights Agent](./agents/cja-data-insights-agent.md)
   - [Agent de gestion des données](./agents/data-management.md)
   - [Agent d’expérience](./agents/agent-experiment.md)
   - [Agent de découverte de champ](./agents/field-discovery-agent.md)
