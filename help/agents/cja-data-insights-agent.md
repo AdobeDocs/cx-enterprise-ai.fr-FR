@@ -100,7 +100,7 @@ Les paramètres suivants régissent l’accès à Data Insights Agent dans Custo
 
   1. Select **[!UICONTROL Enregistrer]** pour enregistrer les autorisations.
 
-  Pour plus d’informations sur le contrôle d’accès, voir [Contrôle d’accès](https://experienceleague.adobe.com/en/docs/analytics-platform/using/technotes/access-control#access-control).
+  Pour plus d’informations sur le contrôle d’accès, voir [Contrôle d’accès](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/technotes/access-control#access-control).
 
 * **Accès aux vues de données** : les vues de données doivent être activées pour Data Insights Agent.
 
@@ -108,7 +108,7 @@ Les paramètres suivants régissent l’accès à Data Insights Agent dans Custo
   >
   >Tenez compte des points suivants lors de l’activation des vues de données :
   >* Vous pouvez activer un maximum de 50 vues de données par organisation IMS. Si vous activez plus de 50 vues de données pour tous les profils de produit pour une organisation donnée, le Data Insights Agent utilisera les 50 vues de données les plus utilisées.
-  >  Vous pouvez utiliser les [informations de la colonne Data Insights Agent dans les vues de données](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/manage-dataviews#manage-data-views) pour afficher le nombre de vues de données activées pour Data Insights Agent dans votre organisation IMS.
+  >  Vous pouvez utiliser les [informations de la colonne Data Insights Agent dans les vues de données](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-dataviews/manage-dataviews#manage-data-views) pour afficher le nombre de vues de données activées pour Data Insights Agent dans votre organisation IMS.
   >* Le Data Insights Agent peut référencer les vues de données incluses à un moment donné le jour même de leur activation.
 
   Pour activer les vues de données pour Data Insights Agent :
@@ -119,7 +119,7 @@ Les paramètres suivants régissent l’accès à Data Insights Agent dans Custo
 
      ![Activer les vues de données pour Data Insights Agent](/help/agents/assets/cja-agent/data-view-enable-dia.png)
 
-     Pour plus d’informations sur l’activation des vues de données pour Data Insights Agent, consultez les [paramètres d’IA pour une vue de données](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/create-dataview#ai-settings/help/data-views/create-dataview.md#ai-settings).
+     Pour plus d’informations sur l’activation des vues de données pour Data Insights Agent, consultez les [paramètres d’IA pour une vue de données](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-dataviews/create-dataview#ai-settings/help/data-views/create-dataview.md#ai-settings).
 
   Pour afficher le nombre de vues de données activées pour Data Insights Agent dans votre organisation IMS :
 
@@ -206,7 +206,7 @@ Adobe Experience Platform Agent Orchestrator vous permet d’accéder aux foncti
 
 Agent Orchestrator interprète votre requête, détermine les agents spécialisés nécessaires et les orchestre pour fournir la réponse appropriée. Il effectue le suivi du contexte dans les interactions à plusieurs tours, de sorte que vous puissiez tirer parti naturellement des requêtes précédentes.
 
-Pour plus d&#39;informations, voir [Adobe Experience Platform Agent Orchestrator](https://business.adobe.com/products/experience-platform/agent-orchestrator.html).
+Pour plus d&#39;informations, voir [Adobe Experience Platform Agent Orchestrator](https://business.adobe.com/fr/products/experience-platform/agent-orchestrator.html).
 
 ## Exemples d’invites de visualisation de données
 
@@ -296,8 +296,8 @@ Vous trouverez ci-dessous les bonnes pratiques relatives à votre configuration 
 
 >[!MORELIKETHIS]
 >
->[Paramètres des composants](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/overview)
->[Dictionnaire de données](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/data-dictionary/data-dictionary-overview)
->[Approuver la mesure calculée](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/cja-calcmetrics/cm-workflow/cm-approving)
->[Partager les segments](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/segments/seg-share)
+>[Paramètres des composants](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-dataviews/component-settings/overview)
+>[Dictionnaire de données](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-components/data-dictionary/data-dictionary-overview)
+>[Approuver la mesure calculée](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-components/cja-calcmetrics/cm-workflow/cm-approving)
+>[Partager les segments](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-components/segments/seg-share)
 
