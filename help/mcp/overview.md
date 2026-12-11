@@ -1,21 +1,21 @@
 ---
 title: Présentation de la passerelle CX Coworker Adobe
-description: La passerelle Adobe CX Coworker est le MCP unifié d’Adobe CX Enterprise. Elle permet aux clients MCP de se connecter une seule fois aux outils de produits pris en charge.
+description: La passerelle CX Coworker d’Adobe est le MCP unifié pour Adobe CX Enterprise, qui permet aux clients MCP de se connecter une seule fois aux outils de produits pris en charge.
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '469'
+source-wordcount: '451'
 ht-degree: 4%
 ---
 # Passerelle CX Coworker Adobe {#mcp-overview}
 
-La passerelle Adobe CX Coworker est le protocole MCP (Unified Model Context Protocol) pour Adobe CX Enterprise. Avec une seule connexion, les clients compatibles avec MCP peuvent accéder aux outils de produit Adobe que votre organisation et votre compte sont autorisés à utiliser.
+La passerelle CX Coworker d’Adobe est le protocole MCP (Unified Model Context Protocol) pour Adobe CX Enterprise. Avec une seule connexion, les clients compatibles avec MCP peuvent accéder aux outils de produit Adobe que votre organisation et votre compte sont autorisés à utiliser.
 
 >[!IMPORTANT]
 >
 >Votre organisation Adobe doit être activée pour pouvoir utiliser les outils de la passerelle **CX Coworker**.
 >
->Si votre organisation n’y a pas encore accès, envoyez un e-mail à [&#128279;](mailto:cx-coworker-gateway-support@adobe.com) pour demander l’activation de votre organisation.
+>Si votre organisation n’y a pas encore accès, envoyez un e-mail à [cx-coworker-gateway-support@adobe.com](mailto:cx-coworker-gateway-support@adobe.com) pour demander l’activation de votre organisation.
 
 Utilisez le point d’entrée de la passerelle CX Coworker pour toute la configuration du client MCP :
 
@@ -38,23 +38,22 @@ Les outils de produit suivants sont documentés dans ce guide :
 
 | Outils de produit | Ce qu’il expose via le point d’entrée | Disponibilité | Documentation |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Real-Time CDP** | Audiences, destinations, sources, espaces de noms d’identité et intégrité de l’activation (lecture seule) | Beta | [Outils &#x200B;](rtcdp-mcp.md) |
-| **Experience Platform** | Schémas, jeux de données, gouvernance des données, Query Service, événements d’audit, mesures d’observabilité et évaluations des contrôles d’intégrité des sandbox (lecture seule) | Beta | [Outils &#x200B;](aep-mcp.md) |
-| **Journey Optimizer** | Campagnes, parcours et configurations de canal (lecture seule) ; modèles de contenu, fragments, pages de destination et contenu de message intégré (lecture et écriture) | Beta | [Outils &#x200B;](ajo-mcp.md) |
-| **Customer Journey Analytics** | Vues de données, dimensions, mesures, rapports, segments, périodes, projets et audiences (lecture et écriture) | Disponible | [Outils &#x200B;](cja-mcp.md) |
-| **Adobe Analytics** | Suites de rapports, dimensions, mesures, rapports, segments, périodes et projets Workspace (lecture et écriture pour les composants pris en charge) | Disponible | [Outils &#x200B;](analytics-mcp.md) |
+| **Experience Platform** | Schémas, jeux de données, gouvernance des données, Query Service, événements d’audit, mesures d’observabilité et évaluations des contrôles d’intégrité des sandbox (lecture seule) | Beta | [Outils Experience Platform](aep-mcp.md) |
+| **Journey Optimizer** | Campagnes, parcours et configurations de canal (lecture seule) ; modèles de contenu, fragments, pages de destination et contenu de message intégré (lecture et écriture) | Beta | [Outils Journey Optimizer](ajo-mcp.md) |
+| **Customer Journey Analytics** | Vues de données, dimensions, mesures, rapports, segments, périodes, projets et audiences (lecture et écriture) | Disponible | [Outils Customer Journey Analytics](cja-mcp.md) |
+| **Adobe Analytics** | Suites de rapports, dimensions, mesures, rapports, segments, périodes et projets Workspace (lecture et écriture pour les composants pris en charge) | Disponible | [Outils Adobe Analytics](analytics-mcp.md) |
 | **Workfront** | Outils de gestion du travail pour les projets, les tâches et les processus d&#39;approbation | Prévisualisation | [Serveur Workfront MCP](https://experienceleague.adobe.com/fr/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview) |
 
 
 >[!NOTE]
 >
->La disponibilité des outils dépend de vos licences de produit, de l’activation de l’organisation, des autorisations de produit et des informations d’identification Adobe utilisées pour l’authentification. Le MCP ne fait apparaître que les outils auxquels votre organisation et votre compte utilisateur ont droit d’accès. Voir [Accès aux outils de la passerelle CX Coworker](access.md).
+>La disponibilité des outils dépend de vos licences de produit, de l’activation de l’organisation, des autorisations de produit et des informations d’identification Adobe utilisées pour l’authentification. Le MCP ne fait apparaître que les outils auxquels votre organisation et votre compte utilisateur ont droit d’accès. Voir [Accéder aux outils de la passerelle CX Coworker](access.md).
 
 
 
-## Commencer {#mcp-get-started}
+## Prise en main {#mcp-get-started}
 
 1. Consultez [Accéder aux outils de la passerelle CX Coworker](access.md) pour confirmer la disponibilité, l’activation et les autorisations du produit.
-2. Suivez [Installation de la passerelle Adobe for CX Coworker](install.md) pour connecter votre client MCP au point d’entrée .
+2. Suivez [Installer Adobe pour la passerelle CX Coworker](install.md) pour connecter votre client MCP au point d’entrée.
 3. Consultez la page produit pour chaque outil de produit que vous prévoyez d’utiliser.
 

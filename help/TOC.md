@@ -5,10 +5,10 @@ user-guide-description: Découvrez comment créer, configurer, intégrer et éte
 description: En savoir plus sur les outils d’IA de CX Enterprise. Améliorez vos connaissances sur les produits et obtenez des informations opérationnelles à l’aide de l’IA dans CX Enterprise.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '219'
-ht-degree: 23%
+source-wordcount: '215'
+ht-degree: 24%
 ---
 
 # IA dans CX Enterprise {#experience-cloud-ai}
@@ -50,7 +50,6 @@ ht-degree: 23%
     - {hide-from-toc}[Installer La Passerelle CX Coworker](./mcp/install.md)
     - {hide-from-toc}[Outils de contexte de session dans la passerelle CX Coworker](./mcp/context-tools.md)
   - Outils de produit {#mcp-product-tools}
-    - {hide-from-toc}[Outils Real-Time CDP](./mcp/rtcdp-mcp.md)
     - {hide-from-toc}[Outils Experience Platform](./mcp/aep-mcp.md)
     - {hide-from-toc}[Outils Journey Optimizer](./mcp/ajo-mcp.md)
     - {hide-from-toc}[Outils Customer Journey Analytics](./mcp/cja-mcp.md)
