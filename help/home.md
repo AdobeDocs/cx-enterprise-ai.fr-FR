@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
+source-git-commit: 42ebec1030b1b39bee8c9034ef3aae00c6ddf69b
 workflow-type: tm+mt
-source-wordcount: '797'
+source-wordcount: '800'
 ht-degree: 4%
 ---
 # L’IA dans les applications CX Enterprise
@@ -72,6 +72,7 @@ Pour savoir comment naviguer dans l’interface, lisez le [guide de l’interfac
 Les agents Experience Platform suivants sont documentés dans ce guide :
 
 - [Agent Audience](./agents/audience.md)
+- [Data Insights Agent](./agents/cja-data-insights-agent.md)
 - [Agent Experimentation](./agents/agent-experiment.md)
 - [Agent de découverte de champ](./agents/field-discovery-agent.md)
 - [Agent Journey](./agents/ajo-agent.md)
