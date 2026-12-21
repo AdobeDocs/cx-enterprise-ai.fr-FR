@@ -5,10 +5,10 @@ user-guide-description: Découvrez comment créer, configurer, intégrer et éte
 description: En savoir plus sur les outils d’IA de CX Enterprise. Améliorez vos connaissances sur les produits et obtenez des informations opérationnelles à l’aide de l’IA dans CX Enterprise.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: 42ebec1030b1b39bee8c9034ef3aae00c6ddf69b
+source-git-commit: 2b5555458ed26c91138e264161038793510ac3a2
 workflow-type: tm+mt
-source-wordcount: '218'
-ht-degree: 23%
+source-wordcount: '215'
+ht-degree: 24%
 ---
 
 # IA dans CX Enterprise {#experience-cloud-ai}
@@ -36,7 +36,6 @@ ht-degree: 23%
   - [Agent de découverte de champ](./agents/field-discovery-agent.md)
   - [Agent Journey](./agents/ajo-agent.md)
   - [Agent du support technique du produit](./agents/product-support.md)
-  - [Préparation des données SQL](./agents/sql-data-prep.md)
   - [Adobe Marketing Agent for Microsoft 365 Copilot](./agents/ama-ms.md)
   - [Agent de notifications](./agents/notifications.md)
   - [Essai avec un collègue](./agents/trial.md)
@@ -55,5 +54,5 @@ ht-degree: 23%
     - {hide-from-toc}[Outils Journey Optimizer](./mcp/ajo-mcp.md)
     - {hide-from-toc}[Outils Customer Journey Analytics](./mcp/cja-mcp.md)
     - {hide-from-toc}[Outils Adobe Analytics](./mcp/analytics-mcp.md)
-    - [Workfront](https://experienceleague.adobe.com/fr/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview)
-    - [Cible](https://experienceleague.adobe.com/fr/docs/target/using/mcp/target-mcp)
+    - [Workfront](https://experienceleague.adobe.com/en/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview)
+    - [Cible](https://experienceleague.adobe.com/en/docs/target/using/mcp/target-mcp)
