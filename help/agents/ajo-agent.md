@@ -62,4 +62,4 @@ ht-degree: 4%
 >
 >Journey Agent a été abandonné et remplacé par Adobe CX Enterprise Coworker. Cette page n’est plus gérée.
 
-Pour créer, analyser et optimiser des parcours dans Adobe Journey Optimizer avec le langage naturel, consultez plutôt la documentation de [collègue dans Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker){target="_blank"}. Pour une visite guidée de l’interface du Chat de vos collègues, consultez le [Guide de l’interface utilisateur du Chat de vos collègues](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Pour créer, analyser et optimiser des parcours dans Adobe Journey Optimizer avec le langage naturel, consultez plutôt la documentation de [collègue dans Journey Optimizer](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/coworker/coworker){target="_blank"}. Pour une visite guidée de l’interface du Chat de vos collègues, consultez le [Guide de l’interface utilisateur du Chat de vos collègues](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/ui-guide){target="_blank"}.
